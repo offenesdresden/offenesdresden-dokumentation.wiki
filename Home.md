@@ -3,6 +3,16 @@ Willkommen im Wiki von Offenes Dresden!
 * [Liste mit potentiellen Datenquellen](https://github.com/offenesdresden/offenesdresden/wiki/Datenquellen)
 
 ## Projekte
-* Ratsinfo
+* [Ratskarte](http://ratskarte.offenesdresden.de/)
 * Parkplatzkarte
-* ...
+* [Kitakarte](http://kitakarte.okdd.de/)
+
+## Wunschdaten
+* ÖPNV Fahrplandaten, Livedaten
+* Geodaten
+ * Gemarkung
+ * Orthofotos
+ * Höhenprofile in hoher Auflösung
+* Baustellenauskunft
+* Umweltdaten
+ * Flusspegelstände
