@@ -9,6 +9,7 @@ Willkommen im Wiki von Offenes Dresden!
 
 ## Wunschdaten
 * ÖPNV Fahrplandaten, Livedaten
+ * Fahrradzählstellen Daten
 * Geodaten
  * Gemarkung
  * Orthofotos
