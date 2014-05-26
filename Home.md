@@ -14,6 +14,7 @@ Willkommen im Wiki von Offenes Dresden!
  * Gemarkung
  * Orthofotos
  * Höhenprofile in hoher Auflösung
+ * Grenzen von Wahlbezirken
 * Baustellenauskunft
 * Umweltdaten
  * Flusspegelstände
