@@ -1,4 +1,4 @@
-CDU
+## CDU
 
 Sehr geehrter ,
  
@@ -199,8 +199,7 @@ Sarah Buddeberg
 (Stellvertretende Stadtvorsitzende)
 
 ## SPD
-
-## Hallo ,
+ Hallo ,
 
 
 Sie haben Recht - das Thema ist bei uns explizit nicht im Programm zu finden. Ein "Nebenthema", nämlich Informationsfreiheit, haben wir in den letzten fünf Jahren intensiv "beackert" - und immerhin hat Dresden jetzt eine (wenn auch noch nicht optimale) Informationsfreiheitssatzung. Beim Thema Open Data sind wir seit einigen Monaten erst einmal dabei, die Architektur der städtischen IT zu "verstehen", mein Stadtratskollege Thomas Blümel hat dazu eine ganze Reihe von schriftlichen Anfragen gestellt. Uns fehlte bisher die Zeit, das auszuwerten, aber ich hatte mir schon vorgenommen, mich nach dem Wahlkampf mal dahinterzuklemmen. Den Grundsatz - mit Steuergeldern finanzierte Daten sind öffentlich zugänglich zu machen - den teilen wir.
