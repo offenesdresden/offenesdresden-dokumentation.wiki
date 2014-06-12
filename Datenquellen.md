@@ -7,3 +7,4 @@
 
 ## Menschenlesbare Daten
 * [Polizeibericht Dresden](http://www.polizeibericht-dresden.de/)
+* [Interaktiver Stadplan](http://stadtplan2.dresden.de)
