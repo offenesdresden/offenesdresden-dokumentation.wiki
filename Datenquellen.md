@@ -8,3 +8,4 @@
 ## Menschenlesbare Daten
 * [Polizeibericht Dresden](http://www.polizeibericht-dresden.de/)
 * [Interaktiver Stadplan](http://stadtplan2.dresden.de)
+* [Flusspegelstände](http://www.umwelt.sachsen.de/de/wu/umwelt/lfug/lfug-internet/hwz/inhalt_re.html)
