@@ -1,5 +1,8 @@
 ## Scraper
 * [Parkplatz scraper](https://github.com/RobTranquillo/parkplaetzeDD)
+* Ratsinfo Scraper:
+** [scrape-a-ris (Orginal Scraper für Köln)](https://github.com/marians/scrape-a-ris)
+** [scrape-a-ris (Anpassung für Dresden)](https://github.com/Mic92/ris-scraper)
 
 ## APIs
 * [Nextbike API](https://nextbike.net/maps/nextbike-official.xml) zeigt wo wie viele Fahrräder verfügbar sind
