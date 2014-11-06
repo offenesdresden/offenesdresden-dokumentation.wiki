@@ -16,17 +16,3 @@ Wenn Du eine Idee für Open Data hast, ein Projekt zum Mitmachen suchst, lernen 
 
 ## Inspirationen
 Wenn ihr noch Inspiration sucht, was für Dresden noch so alles gebastelt werden könnte, dann schaut euch doch mal bei http://brigade.codeforamerica.org/ um oder schaut euch das Video http://vimeo.com/87042604 an oder erkundet die Datenportale von Hamburg oder Berlin http://daten.hamburg.de, http://daten.berlin.de. Hier noch ein paar Beispiele aus Zürich: http://blog.tagesanzeiger.ch/datenblog/index.php/1418/zuerich-durch-die-datenbrille-2.
-
-
-# Einladungsliste/Prozedur
-Einladung zum Nächsten Termin, sollte spätestens eine Woche vorher erscheinen auf:
-- www.codefor.de/dresden -> siehe github Repostitory
-- http://pad.okfn.org/p/oklab-dresden
-- C3D2 Kalender -> vv01f fragen oder direkt ins repository ändern
-- twitter -> ausserdem noch einmal einen Tag vorher
-- C3D2 ML
-- Piraten Dresden ML
-- ...weitere Gruppen?
-
-- (Frauengruppen??)
-- (Datenjournalismusgruppe?)
