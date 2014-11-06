@@ -11,7 +11,7 @@ und der ris-scraper von offenes Koeln.de
 Daraus wurden schon Haushaltslisten erstellt:
 * [haushalt-2011_12](https://gist.github.com/Mic92/194089d7c97300b250f6)
 * [haushalt-2013_14](https://gist.github.com/Mic92/25df212701e223886f10)
-** [diese csv noch mal für openspending.org umgesetzt](https://github.com/RobTranquillo/Haushalt-Dresden-2013-2014-csv)
+ * [diese csv noch mal für openspending.org umgesetzt](https://github.com/RobTranquillo/Haushalt-Dresden-2013-2014-csv)
 
 ..und Anwendungen dafür gebaut:
 * http://astro.github.io/dresden-haushalt/
