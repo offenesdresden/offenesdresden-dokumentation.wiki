@@ -3,7 +3,7 @@ Willkommen im Wiki von Offenes Dresden!
 * [Liste mit potentiellen Datenquellen](https://github.com/offenesdresden/offenesdresden/wiki/Datenquellen)
 
 ## Projekte
-* Dresdener Haushalt
+* [Dresdener Haushalt](https://github.com/offenesdresden/offenesdresden-dokumentation/wiki/Haushalt-Dresden)
 * [Codeweek EU 2014](https://github.com/offenesdresden/offenesdresden/wiki/codeweek)
 * [Ratskarte](http://ratskarte.offenesdresden.de/)
 * Parkplatzkarte
