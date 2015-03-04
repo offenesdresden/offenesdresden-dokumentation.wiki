@@ -17,3 +17,7 @@ Wir würden gerne verschiedene Sensordaten über die Stadt verteilt erfassen und
 ## Datenübertragung
 
 * Store and Forward, am Ende Übertragung per Internet an Server
+
+## Potenzielle Hardware
+
+* http://airqualityegg.com/
