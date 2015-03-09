@@ -21,3 +21,4 @@ Wir würden gerne verschiedene Sensordaten über die Stadt verteilt erfassen und
 ## Potenzielle Hardware
 
 * http://airqualityegg.com/
+* [Smart Citizen Kit](https://smartcitizen.me/pages/sck)
