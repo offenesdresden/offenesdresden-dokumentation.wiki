@@ -23,3 +23,6 @@ Wir würden gerne verschiedene Sensordaten über die Stadt verteilt erfassen und
 
 * http://airqualityegg.com/
 * [Smart Citizen Kit](https://smartcitizen.me/pages/sck)
+
+## Anmerkungen zu Sensoren
+* CO2 Sensoren sind leider [ziemlich teuer](http://www.co2meter.com/products/k-30-co2-sensor-module)
