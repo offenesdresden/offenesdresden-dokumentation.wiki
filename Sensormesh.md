@@ -13,6 +13,7 @@ Wir würden gerne verschiedene Sensordaten über die Stadt verteilt erfassen und
 * Netzwerkaktivität
     * Bluetooth, W-LAN
 * Radioaktivität
+* Erschütterungen (Vibrationen durch Straßenbahnen, LKW, Sprengungen, Erdbeben)
 
 ## Datenübertragung
 
