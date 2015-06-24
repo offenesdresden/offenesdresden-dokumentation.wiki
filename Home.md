@@ -7,7 +7,7 @@ Willkommen im Wiki von Offenes Dresden!
 * [Codeweek EU 2014](https://github.com/offenesdresden/offenesdresden/wiki/codeweek)
 * [Ratsinformationssystem](offenesdresden/offenesdresden/wiki/ratsinformation)
  * [Ratskarte](http://ratskarte.offenesdresden.de/)
-* Parkplatzkarte
+* [Parkplatzdaten/ParkenDD](https://github.com/offenesdresden/ParkAPI/wiki)
 * [Kitakarte](http://kitakarte.okdd.de/)
 
 ## Wunschdaten
