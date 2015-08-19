@@ -1,8 +1,8 @@
 ## OK Lab Dresden
 
-Die Bezeichnung _OK Lab_ entspringt dem Namen des Trägervereins, der Open Knowledege Foundation Germany und konkret ihrem Projekt [http://codefor.de](codefor.de). Labs bezeichnet agierende Gruppen in und um Städte, die das Thema [Open Data](https://de.wikipedia.de/Open_Data) bearbeiten und voranbringen. Dabei werden häufig die Stadt- und Landesinformationen nutzbar gemacht.
+Die Bezeichnung _OK Lab_ entspringt dem Namen des Trägervereins, der Open Knowledege Foundation Germany und konkret ihrem Projekt [codefor.de](http://codefor.de). Labs bezeichnet agierende Gruppen in und um Städte, die das Thema [Open Data](https://de.wikipedia.de/Open_Data) bearbeiten und voranbringen. Dabei werden häufig die Stadt- und Landesinformationen nutzbar gemacht.
 
-Die Treffen finden seit Anfang 2014 [https://c3d2.de/space.html](beim C3D2 und seinen Räumen) statt.
+Die Treffen finden seit Anfang 2014 [beim C3D2 und seinen Räumen](https://c3d2.de/space.html) statt.
 
 # Beschreibung
 
