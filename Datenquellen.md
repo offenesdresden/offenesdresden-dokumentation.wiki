@@ -13,3 +13,10 @@ Ratsinfo Scraper:
 * [Polizeibericht Dresden](http://www.polizeibericht-dresden.de/)
 * [Interaktiver Stadplan](http://stadtplan2.dresden.de)
 * [Flusspegelstände](http://www.umwelt.sachsen.de/de/wu/umwelt/lfug/lfug-internet/hwz/inhalt_re.html)
+
+## Portale
+* [GovData](https://govdata.de/), das Portal von Deutschland
+* [OffeneDaten.de](https://offenedaten.de/), das Portal zu Deutschland
+
+## Homepages mit Verweisen
+* [Open Government Data Sachsen](http://opendata.sachsen.de)
