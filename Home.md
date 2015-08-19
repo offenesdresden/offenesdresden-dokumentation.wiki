@@ -4,7 +4,7 @@ Willkommen im Wiki von Offenes Dresden!
 
 ## Projekte
 * [Dresdener Haushalt](https://github.com/offenesdresden/offenesdresden-dokumentation/wiki/Haushalt-Dresden)
-* [Codeweek EU 2014](https://github.com/offenesdresden/offenesdresden/wiki/codeweek)
+* [Europe Code Week 2015](../Europe-Code-Week#2015)
 * [Ratsinformationssystem](offenesdresden/offenesdresden/wiki/ratsinformation)
  * [Ratskarte](http://ratskarte.offenesdresden.de/)
 * [Parkplatzdaten/ParkenDD](https://github.com/offenesdresden/ParkAPI/wiki)
