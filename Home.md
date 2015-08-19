@@ -21,3 +21,6 @@ Willkommen im Wiki von Offenes Dresden!
 * Baustellenauskunft
 * Umweltdaten
  * Flusspegelstände
+
+## weiter und verwandte Dokumentation
+* https://wiki.c3d2.de/Open_Data
